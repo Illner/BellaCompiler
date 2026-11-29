@@ -36,7 +36,7 @@ To run the knowledge compiler:
 ```console
 ./Bella < -w | -pw | -nw | -d | -sd > < -ph | -ka | -cd > -i input_file
         [-c] [-e] [-r] [-ccef] [ -s statistics_file ] [ -o output_file ] [ -t positive_integer (default: 86400) ]
-        [ -seed integer (min: 0, max: 2147483646, default: randomised) ] [ -m_ss | -g_ss ]
+        [ -seed integer (min: 0, max: 2147483646, default: randomised) ] [ -c_ss | -m_ss | -g_ss ]
         [ -r_dh | -dlcs_dh | -dlis_dh | -dlcs_dlis_dh | -vsids_dh | -vsads_dh | -jwos_dh | -jwts_dh | -eupc_dh | -aupc_dh ]
         [ -n_ccs | -s_ccs | -h_ccs | -b_ccs | -i_ccs | -c_ccs [integer] (min: 0, max: 10, default: 2) ] [ -n_cccs | -s_cccs | -c_cccs ]
         [ -n_hccs | -s_hccs | -h_hccs | -b_hccs | -c_hccs [integer] (min: 0, max: 10, default: 2) ] [ -n_hcccs | -s_hcccs | -c_hcccs ]
@@ -92,7 +92,8 @@ Files:
 
 SAT solvers:
 
-* **-m_ss** — MiniSat *(default)*
+* **-c_ss** — CaDiCaL *(default)*
+* **-m_ss** — MiniSat
 * **-g_ss** — Glucose
 
 Decision heuristics:
@@ -201,23 +202,23 @@ Bella ships with two test binaries. Run both to verify a build.
 ```
 
 > [!NOTE]
-> The test takes around 1 hour.
+> The test takes around 2 hours.
 
 ## Third-Party Software
 
 ### SAT Solvers
 
+* [CaDiCaL 3.0.1 (Hydra version)](https://github.com/Illner/CaDiCaL)
+
 * [MiniSat 2.2.0 (d4v2 version)](https://github.com/crillab/d4v2)
 
 * [Glucose 3.0 (d4v2 version)](https://github.com/crillab/d4v2)
-
-* [CaDiCaL 3.0.1 (Hydra version)](https://github.com/arminbiere/cadical) — _work in progress_
 
 * [MiniSat 2.2.0](https://github.com/niklasso/minisat) — _implemented, not used_
 
 ### Hash Maps
 
-* [unordered_dense v5.3.1](https://github.com/martinus/unordered_dense)
+* [unordered_dense v5.3.3](https://github.com/martinus/unordered_dense)
 
 * [robin-hood-hashing 3.11.5](https://github.com/martinus/robin-hood-hashing)
 
